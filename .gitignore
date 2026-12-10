@@ -1,0 +1,6 @@
+.env
+.env.*
+*.local
+*backup*.json
+private/
+.DS_Store
